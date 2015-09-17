@@ -9,7 +9,7 @@ Clic on connection, it will list existing plannings. Choose a planning.
 It is possible to add a map behind all layers. For that, A QGIS plugin is needed (Open Layer plugins for example)
 ## Functionalities
 ### Create a zoning
-Clic on create a zoning. Choosse a name and save.
+Clic on create a zoning. Choose a name and save.
 ### Edit data attributes
 Choose the layer going to be modified. Clic on edit layer. open attributes table and save after the modifications.
 ### Change zone form
