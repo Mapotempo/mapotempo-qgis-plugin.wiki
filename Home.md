@@ -11,7 +11,7 @@ It is possible to add a map behind all layers. For that, A QGIS plugin is needed
 ### Create a zoning
 Clic on create a zoning. Choose a name and save.
 ### Edit data attributes
-Choose the layer going to be modified. Clic on edit layer. open attributes table and save after the modifications.
+Choose the layer going to be modified. Clic on edit layer. Open attributes table and save after the modifications.
 ### Change zone form
 Choose the layer going to be modified. Clic on edit layer. Then it's possible to modify the zone form with all QGIS tools
 ### Change delivery order or delivery route
