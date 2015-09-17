@@ -6,7 +6,7 @@ Plus besoin  de les renseigner à nouveau lors d'une prochaine connexion au mêm
 
 ## Récupérer les éléments de l'API
 Cliquer ensuite sur le bouton connexion, cela va lister les plannings existants. Choisissez ensuite le planning voulu.  
-Après le chargement, vous pouvez voir tous les éléments du planning qui sont apparues.  
+Après le chargement, vous pouvez voir tous les éléments du planning qui sont apparus.  
 Il est possible de rajouter un fond de carte afin de mieux visualiser les éléments du planning. Pour cela il faut ajouter une extension QGIS (Open Layer plugins par exemple)
 ## Fonctionnalités
 ### Créer un zonage
