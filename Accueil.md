@@ -14,7 +14,7 @@ Pour cela cliquer sur créer un zonage. Choisir un nom et sauvegarder
 ### Éditer des attributs des jeux de données
 Choisir le layer dans lequel les données à modifier sont présentes. Mettre le layer en mode édition. Ouvrir la table des attributs, puis quand les données ont été modifiées sauvegarder le layer.
 ### Changer la forme d'un zonage
-De même que pour les attributs, mettre le layer à éditer en mode édition. Ensuite il est possible de le modifier à souhait, avec tous les outils de QGIS (le déplacer, le supprimer, ajouter des points, bouger des point, ...)
+De même que pour les attributs, mettre le layer à éditer en mode édition. Ensuite il est possible de le modifier à souhait, avec tous les outils de QGIS (le déplacer, le supprimer, ajouter des points, bouger des points, ...)
 ### Changer l'ordre de distribution d'une livraison ou la faire basculer dans une autre tournée
 Il suffit d'utiliser un glisser déposer dans le menu latéral
 ### Activer / Désactiver une livraison
