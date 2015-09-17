@@ -5,7 +5,7 @@ Clic on parameter button in plugin panel, fill parameters correctly and save.
 Next time no need to fill parameters for the same account.
 
 ## Get API elements
-Clic on connection, it will list existing planning. Choose a planning.  
+Clic on connection, it will list existing plannings. Choose a planning.  
 It is possible to add a map behind all layers. For that, A QGIS plugin is needed (Open Layer plugins for example)
 ## Functionalities
 ### Create a zoning
